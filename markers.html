@@ -147,6 +147,14 @@
     .map-title {
         text-align: center;
     }
+ 
+    .lines-container {
+        object-fit: cover;
+    }
+    .lines-container video {
+        width: 100% !important;
+        display: block;
+    }
 
 </style>
 <body>
@@ -171,8 +179,18 @@
 
         <p> In the summer of 2024, I pitched and reported a data-driven <a href="https://www.midstory.org/what-can-we-learn-from-200000-u-s-historical-markers/" target="_blank" class="inline">story for Midstory</a> about how we choose to commemorate our past, based on data from the <a href="https://www.hmdb.org/" target="_blank" class="inline">Historical Marker Database.</a> </p>
         <p>The published story uses ArcGIS and Flourish, 
-        but I've been chipping away at a custom-code/vis version because I still have lots of questions about this dataset. 
+        but I've been chipping away at a custom-code/vis version because I am still excited about this dataset. 
         <br>
+        <p>For one, I've made a <a href="https://mollypt.github.io/historical-markers/" target="_blank" class="inline">custom interactive</a> about the most salient historical years, based on analysis of historical markers' text (using Svelte, D3, and Python for text processing).</p>
+        <a href = "https://mollypt.github.io/historical-markers/" target="_blank">
+            <div class="lines-container">
+                <video autoplay muted loop playsinline width="600" src="thumbnails/historylines.mov">
+            </div>
+            <div class="caption">Click to open interactive</div>
+        </a>
+        <br>    
+
+        <p>Recently, I've been exploring markers' point geography.</p>
         <br>
         <div class="img-container">
             <img id ="all" src="thumbnails/all-markers-dots-layered.png">
@@ -180,7 +198,7 @@
         <div class="caption">Every marker in the contiguous U.S.</div>
         <br>
 
-        <p>Recently, I've been exploring markers' point geography.
+       <p>
             I'm curious about the 
             extent to which public history is tied to historical geography.
             <br>
