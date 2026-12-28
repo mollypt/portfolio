@@ -1,6 +1,12 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Who's in a name?</title>
+
     <link rel="stylesheet" href="ft.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -9,180 +15,220 @@
     <link rel="stylesheet" href="https://use.typekit.net/mhl8zjo.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://s3.amazonaws.com/static.getsnworks.com/fontawesome/5.15.2/css/all.min.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'sofia-pro', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .text {
+            width: 40%;
+            max-width: 720px;
+            margin: auto;
+            font-size: 1.05rem;
+            font-weight: 400;
+            line-height: 1.55;
+        }
+
+        .video-container {
+            width: 100%;
+            margin: auto;
+        }
+
+        video {
+            width: 55%;
+            height: auto;
+            margin: auto;
+            display: block;
+            clip-path: inset(0 0 2% 2%);
+        }
+
+        .img-container {
+            width: 100%;
+            margin: auto;
+            overflow: hidden;
+        }
+
+        img {
+            width: 20%;
+            max-width: 220px;
+            height: auto;
+            margin: auto;
+            display: block;
+        }
+
+        h3 {
+            text-align: center;
+        }
+
+        a:visited,
+        a:hover,
+        a:active,
+        a {
+            color: gray;
+            text-decoration: none;
+            font-weight: 400;
+        }
+
+        .heading {
+            width: 40%;
+            margin: 2% auto 1%;
+        }
+
+        .title {
+            text-align: center;
+        }
+
+        h4 {
+            color: rgb(83, 154, 196);
+        }
+
+        #back {
+            color: black;
+            text-decoration: underline;
+        }
+
+        .caption {
+            text-align: center;
+            color: gray;
+            font-style: italic;
+        }
+
+        .link {
+            text-decoration: underline;
+            margin-bottom: 0;
+        }
+
+        .external {
+            color: blue !important;
+            text-decoration: underline;
+        }
+
+        /* Mobile */
+        @media (max-width: 700px) {
+
+            .heading {
+                width: 88%;
+                margin: 18px auto 28px;
+                font-size: 0.95rem;
+            }
+
+            .img-container {
+                width: 100%;
+            }
+
+            img {
+                width: 42%;
+                max-width: 170px;
+            }
+
+            .title {
+                width: 92%;
+                margin: 0 auto;
+            }
+
+            .title h1 {
+                font-size: 2rem;
+                line-height: 1.15;
+                margin: 18px 0 24px;
+            }
+
+            .text {
+                width: 88%;
+                font-size: 1rem;
+                line-height: 1.6;
+            }
+
+            .text p {
+                margin-top: 0;
+                margin-bottom: 1.2em;
+            }
+
+            .video-container {
+                width: 100%;
+                margin: 16px auto;
+            }
+
+            video {
+                width: 100%;
+                height: auto;
+                clip-path: none;
+            }
+
+            h3 {
+                font-size: 1.2rem;
+                padding: 0 5%;
+            }
+
+            .caption {
+                width: 88%;
+                margin: 12px auto;
+                font-size: 0.85rem;
+                line-height: 1.4;
+            }
+
+        }
+
+        /* Smaller phones */
+        @media (max-width: 380px) {
+            .title h1 {
+                font-size: 1.8rem;
+            }
+
+            .text {
+                width: 90%;
+                font-size: 0.95rem;
+            }
+
+            .heading {
+                width: 90%;
+            }
+        }
+    </style>
 </head>
-<style>
-    body {
-        font-family: 'Inter';
-        font-family: 'sofia-pro', sans-serif; 
-        /* font-family: 'franklin-gothic-urw', sans-serif;;  */
-    }
 
-    .text {
-        width: 40%;
-        margin: auto;
-        font-size: 1.05rem;
-        font-weight: 400;
-    }
-
-    .video-container {
-        margin: auto;
-        width: 100%;
-    }
-
-    video {
-        width: 55%;
-        margin: auto;
-        display: block;
-        clip-path: inset(0 0 2% 2%);
-    }
-
-
-    .img-container {
-        width: 100%;
-        margin: auto;
-        overflow: hidden;
-
-    }
-
-    img {
-        width: 20%;
-        margin: auto;
-        display: block;
-    }
-    
-    h3 {
-        text-align: center;
-    }
-
-
-
-    a:visited,
-    a:hover,
-    a:active,
-    a {
-        color: gray;
-        text-decoration: none;
-        font-weight: 400;
-    }
-
-    .heading {
-        width: 40%;
-        margin: auto;
-        margin-bottom: 1%;
-        margin-top: 2%;
-    }
-
-
-
-    .title {
-        text-align: center;
-    }
-
-    h4 {
-        color: rgb(83, 154, 196);
-    }
-
-    #back {
-        color: black;
-        text-decoration: underline;
-    }
-
-   .caption {
-        text-align: center;
-        color: gray;
-        font-style: italic;
-    }
-
-    .link {
-        text-decoration: underline;
-        margin-bottom: 0;
-    }
-
-    .external {
-        color: blue !important; 
-        text-decoration: underline;
-    }
-</style>
 <body>
+
     <div class="heading">
         <a href="index.html">Back to projects</a>
     </div>
 
     <div class="img-container">
-        <img src="thumbnails/bakery.png">
-        </div>
+        <img src="thumbnails/bakery.png" alt="Illustrated storefront">
+    </div>
+
     <div class="title">
         <h1>Who's in a name?</h1>
     </div>
+
     <div class="text">
+
         <p>
             Storefronts everywhere bear the names of their owners. On my daily walk to the train, I pass Dave’s Fresh Pasta, Anne Marie’s Salon, and Nellie’s Flowers.
         </p>
 
-        <p> Eponyms connote individuality, but at scale, they tell a story about who we trust to provide particular goods or services. For The Pudding, I've analyzed more than 580,000 eponymns from a dataset of U.S. storefronts open at any point since 2004.</p>
         <p>
-            The story is in progress (expected publication is early 2027), but a preview is available <a class="external" href="https://mollypt.github.io/store-names-demo/" target="_blank">here.</a> The public repo is also visible <a class="external" href="https://github.com/the-pudding/store-names" target="_blank">here</a>.</p>
-        <p>I'm working with Jan Diehm with illustrations by Joel Holland. </p>
-    <p>For development, I am using Svelte and D3.</p>
+            Eponyms connote individuality, but at scale, they tell a story about who we trust to provide particular goods or services. For The Pudding, I've analyzed more than 580,000 eponyms from a dataset of U.S. storefronts open at any point since 2004.
+        </p>
 
-    <br>
+        <p>
+            The story is in progress (expected publication is early 2027), but a preview is available
+            <a class="external" href="https://mollypt.github.io/store-names-demo/" target="_blank" rel="noopener noreferrer">here.</a>
+            The public repo is also visible
+            <a class="external" href="https://github.com/the-pudding/store-names" target="_blank" rel="noopener noreferrer">here</a>.
+        </p>
 
-        </div>
-<!--         
-    <h3>1. Topper: Testing your intuitions</h3>
-        <div class="text">The story begins with a quiz asking which of three names is 
-            most likely to appear on a given business category. 
-            The idea is to prompt readers to reflect on their implicit 
-            associations before introducing any methodology or analysis.<br>
-        </div>
-         <div class="video-container quiz">
-        <video autoplay muted loop playsinline width="600">
-            <source src="thumbnails/quiz-light-mp4.mov" type="video/mp4">
-            Your browser does not support the video tag.
-            </video>
-        </div>   
-        <p class="caption">If clip does not play, see video <a class="link" href="https://drive.google.com/file/d/1nEGlLYsmJjy-aD9pDHXA5om58q3O6deW/view?usp=drive_link" target="_blank">here</a>.</p>
+        <p>
+            I am leading data analysis, writing, and technical development. I'm working with Jan Diehm with illustrations by Joel Holland.
+        </p>
 
-    <br>
-
-    <h3>2. Analyzing categories by gender</h3>
-    <div class="text">
-        <p>I used the Gender Guesser Python library to classify names by gender (or as androgenous).
-             This section uses a beewarm chart to compare the gender composition of different categories,
-              highlighting the granularity of our gendered expectations.<p><br>
     </div>
-    <div class="video-container">
-        <video autoplay muted loop playsinline width="600" id="gender">
-            <source src="thumbnails/gender-really-fixed-mp4.mov" type="video/mp4">
-            Your browser does not support the video tag.
-        </video>
-    </div>   
-    <p class="caption">Narration is hidden from this preview.</p>
-    <p class="caption">If clip does not play, see video <a class="link" href="https://drive.google.com/file/d/1ByiaulK0RBxJQiK7IlAHHHmnyGr77ttg/view?usp=drive_link" target="_blank">here</a>.</p>
-    <br>
-
-    <h3>3. Names by category</h3>
-    <div class="text">
-        <p>This section explores the most common, and most overrerpresented, names by business category.</p> 
-    </div>
-    <div class="video-container">
-        <video autoplay muted loop playsinline width="600">
-            <source src="thumbnails/street-trimmed-mp4.mov" type="video/mp4">
-            Your browser does not support the video tag.
-        </video>
-    </div>   
-    <p class="caption">If clip does not play, see video <a class="link" href="https://drive.google.com/file/d/1abTUu_aqoe0wP5Rusyn9AydtsrtEPmFU/view?usp=drive_link" target="_blank">here</a>.</p>
-
-    <br>
-    
-
-    <div class="text">
-    <p><b>4. TK:</b> A final section allowing readers to 
-        search for specific names and explore their category profiles, geography, and similar names.</p>
-        <br>
-        <br>
-
-    </div> -->
 
 </body>
 </html>
